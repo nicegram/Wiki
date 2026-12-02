@@ -1,7 +1,7 @@
 ---
 description: Short answers about Nicegram safety, VPN, downloads, official channels, interface language, finding channels and groups, search, support, advertising, login code, banned number, hacked or deleted account, privacy, permissions, scams, spam, Premium, refunds, sensitive content, wallet, ATT points, deleted messages, Ghost mode.
-generated_from: nicegram/dataroom@4b858de
-rendered_on: 2026-11-25
+generated_from: nicegram/dataroom@ddae2b1
+rendered_on: 2026-12-02
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
@@ -25,7 +25,7 @@ each topic step by step.
 
 **Safety and scams:** [Can I trust someone in a Nicegram chat who offers to help?](#can-i-trust-someone-in-a-nicegram-chat-who-offers-to-help) · [Where did my NFT stickers or gifts go?](#where-did-my-nft-stickers-or-gifts-go) · [How do I report spam?](#how-do-i-report-spam)
 
-**Premium and subscriptions:** [Is Nicegram free?](#is-nicegram-free) · [How do I get or turn on Nicegram Premium?](#how-do-i-get-or-turn-on-nicegram-premium) · [How do I cancel a subscription or ask for a refund?](#how-do-i-cancel-a-subscription-or-ask-for-a-refund) · [How do I cancel Nicegram Premium on iPhone or Android and ask Apple or Google for a refund?](#how-do-i-cancel-nicegram-premium-on-iphone-or-android-and-ask-apple-or-google-for-a-refund) · [Why does my free trial show no active subscription?](#why-does-my-free-trial-show-no-active-subscription) · [How many AI messages does each plan include?](#how-many-ai-messages-does-each-plan-include)
+**Premium and subscriptions:** [Is Nicegram free?](#is-nicegram-free) · [How do I get or turn on Nicegram Premium?](#how-do-i-get-or-turn-on-nicegram-premium) · [How do I cancel a subscription or ask for a refund?](#how-do-i-cancel-a-subscription-or-ask-for-a-refund) · [How do I cancel Nicegram Premium on iPhone or Android and ask Apple or Google for a refund?](#how-do-i-cancel-nicegram-premium-on-iphone-or-android-and-ask-apple-or-google-for-a-refund) · [Where is the Telegram account that comes with Nicegram Premium+?](#where-is-the-telegram-account-that-comes-with-nicegram-premium) · [Why does my free trial show no active subscription?](#why-does-my-free-trial-show-no-active-subscription) · [How many AI messages does each plan include?](#how-many-ai-messages-does-each-plan-include)
 
 **Content:** [How do I hide 18+ content?](#how-do-i-hide-18-content) · [Why can't I see sensitive (18+) or restricted content?](#why-cant-i-see-sensitive-18-or-restricted-content)
 
@@ -338,6 +338,10 @@ Nicegram subscriptions bought in the App Store or Google Play follow that store'
 ## How do I cancel Nicegram Premium on iPhone or Android and ask Apple or Google for a refund?
 
 You cancel a Nicegram Premium subscription yourself, in the store where you bought it. iPhone or iPad: open Settings, tap your name, tap Subscriptions, tap Nicegram, then tap Cancel Subscription (you may need to scroll down). Android: open your subscriptions in Google Play (<https://play.google.com/store/account/subscriptions>), select Nicegram, tap Cancel subscription and follow the instructions; uninstalling the app does not cancel the subscription. A refund for a subscription bought in the App Store or Google Play is decided by that store under its rules; Nicegram itself does not issue refunds for it. To ask Apple for a refund: sign in to <https://reportaproblem.apple.com>, choose "I'd like to", then "Request a refund", choose the reason and the Nicegram subscription, and submit. To ask Google Play: on <https://play.google.com> select your profile picture, then Payments & subscriptions, then Budget & order history, find the Nicegram order, choose Report a problem and say that you would like a refund. If you still need help, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>).
+
+## Where is the Telegram account that comes with Nicegram Premium+?
+
+Nicegram Premium+ includes a Telegram account. After a server failure the stock was refilled and these accounts are issued again: open the accounts section in Nicegram, where the account's session should be. If it is not there, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>), who issues the account by hand. If you want a refund: if you paid in the App Store, ask Apple at <https://reportaproblem.apple.com> (choose "I'd like to", then "Request a refund"); if you paid in Google Play or another way, the support manager arranges the refund.
 
 ## Why does my free trial show no active subscription?
 

@@ -1,7 +1,7 @@
 ---
 description: Nicegram release notes for iPhone, iPad and Android, newest first.
-generated_from: nicegram/dataroom@4b858de
-rendered_on: 2026-11-25
+generated_from: nicegram/dataroom@ddae2b1
+rendered_on: 2026-12-02
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
