@@ -1,7 +1,7 @@
 ---
 description: Short answers about Nicegram safety, VPN, downloads, official channels, interface language, finding channels and groups, search, support, advertising, login code, banned number, hacked or deleted account, privacy, permissions, scams, spam, Premium, refunds, sensitive content, wallet, ATT points, deleted messages, Ghost mode.
-generated_from: nicegram/dataroom@ddae2b1
-rendered_on: 2026-12-02
+generated_from: nicegram/dataroom@0f3862c
+rendered_on: 2026-12-28
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
@@ -329,7 +329,7 @@ Nicegram is free to download. A Nicegram Premium subscription unlocks additional
 
 ## How do I get or turn on Nicegram Premium?
 
-To get or activate Nicegram Premium, open Settings in Nicegram: on iPhone and iPad tap Premium, on Android tap Nicegram Premium. That screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed, reinstalled Nicegram or moved to a new device? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it.
+To get or activate Nicegram Premium, open Settings in Nicegram and tap Premium; on Android it is right under AI Assistant. A row called Telegram Premium is Telegram's own subscription, not this one. The Nicegram Premium screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed, reinstalled Nicegram or moved to a new device? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it.
 
 ## How do I cancel a subscription or ask for a refund?
 
@@ -341,7 +341,7 @@ You cancel a Nicegram Premium subscription yourself, in the store where you boug
 
 ## Where is the Telegram account that comes with Nicegram Premium+?
 
-Nicegram Premium+ includes a Telegram account. After a server failure the stock was refilled and these accounts are issued again: open the accounts section in Nicegram, where the account's session should be. If it is not there, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>), who issues the account by hand. If you want a refund: if you paid in the App Store, ask Apple at <https://reportaproblem.apple.com> (choose "I'd like to", then "Request a refund"); if you paid in Google Play or another way, the support manager arranges the refund.
+Nicegram Premium+ includes a Telegram account. If the Premium+ account was not received, first open the accounts section in Nicegram, where the account's session should be. If it is not there, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>), who issues the account by hand. If you want a refund: if you paid in the App Store, ask Apple at <https://reportaproblem.apple.com> (choose "I'd like to", then "Request a refund"), and if Apple declines, write to the support manager, who looks into it; if you paid in Google Play or another way, the support manager arranges the refund.
 
 ## Why does my free trial show no active subscription?
 
