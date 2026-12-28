@@ -1,7 +1,7 @@
 ---
 description: Quick answers, release notes and official links for Nicegram.
-generated_from: nicegram/dataroom@ddae2b1
-rendered_on: 2026-12-02
+generated_from: nicegram/dataroom@0f3862c
+rendered_on: 2026-12-28
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
