@@ -1,7 +1,7 @@
 ---
 description: Short answers about Nicegram safety, VPN, downloads, official channels, interface language, finding channels and groups, search, support, advertising, login code, banned number, hacked or deleted account, privacy, permissions, scams, spam, Premium, refunds, sensitive content, wallet, ATT points, deleted messages, Ghost mode.
-generated_from: nicegram/dataroom@0f3862c
-rendered_on: 2026-12-28
+generated_from: nicegram/dataroom@6293427
+rendered_on: 2026-12-29
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
@@ -15,7 +15,7 @@ each topic step by step.
 
 **Downloads and official places:** [Where do I download Nicegram?](#where-do-i-download-nicegram) · [Which iOS or Android version does Nicegram need?](#which-ios-or-android-version-does-nicegram-need) · [How do I install Nicegram on Huawei or a phone without Google Play?](#how-do-i-install-nicegram-on-huawei-or-a-phone-without-google-play) · [Which Nicegram website and Telegram channels are official?](#which-nicegram-website-and-telegram-channels-are-official)
 
-**Using the app:** [Are my contacts told when I join, and how do I turn that notice off?](#are-my-contacts-told-when-i-join-and-how-do-i-turn-that-notice-off) · [Where is the Nicegram assistant button?](#where-is-the-nicegram-assistant-button) · [Why is the Downloads tab missing?](#why-is-the-downloads-tab-missing) · [How do I create a group or a channel?](#how-do-i-create-a-group-or-a-channel) · [Where is my Telegram link, and how do I set a username?](#where-is-my-telegram-link-and-how-do-i-set-a-username) · [How do I get notifications from a muted channel back?](#how-do-i-get-notifications-from-a-muted-channel-back) · [How do I turn off automatic chat translation?](#how-do-i-turn-off-automatic-chat-translation) · [Where is the cache, and how do I clear it?](#where-is-the-cache-and-how-do-i-clear-it) · [How do I save a video to my phone?](#how-do-i-save-a-video-to-my-phone) · [How do I choose the quality when saving a video on iPhone?](#how-do-i-choose-the-quality-when-saving-a-video-on-iphone) · [How do I copy someone's user ID?](#how-do-i-copy-someones-user-id) · [How do I find a public group, channel or person?](#how-do-i-find-a-public-group-channel-or-person) · [How do I see all photos and videos from my chats?](#how-do-i-see-all-photos-and-videos-from-my-chats) · [Where are my archived chats, and how do I unarchive one?](#where-are-my-archived-chats-and-how-do-i-unarchive-one) · [How do I delete my story?](#how-do-i-delete-my-story) · [How do I send a Telegram gift to myself?](#how-do-i-send-a-telegram-gift-to-myself) · [How do I choose where links open?](#how-do-i-choose-where-links-open) · [Where is the history of pages I opened in the app?](#where-is-the-history-of-pages-i-opened-in-the-app) · [How do I add a song to my profile?](#how-do-i-add-a-song-to-my-profile) · [How do I get calls on only one device?](#how-do-i-get-calls-on-only-one-device) · [How do I set an automatic greeting message?](#how-do-i-set-an-automatic-greeting-message) · [Can Nicegram AI write a reply for me?](#can-nicegram-ai-write-a-reply-for-me) · [If I delete my group, is it deleted for everyone?](#if-i-delete-my-group-is-it-deleted-for-everyone) · [How do I delete an old profile photo?](#how-do-i-delete-an-old-profile-photo) · [Why did my messages disappear, and how do I turn off auto-delete?](#why-did-my-messages-disappear-and-how-do-i-turn-off-auto-delete) · [How do I turn off slow mode in my group?](#how-do-i-turn-off-slow-mode-in-my-group) · [Why do messages show the wrong time?](#why-do-messages-show-the-wrong-time) · [How do I delete all messages in a chat?](#how-do-i-delete-all-messages-in-a-chat) · [How do I change my channel's link?](#how-do-i-change-my-channels-link) · [How do I switch to dark mode?](#how-do-i-switch-to-dark-mode) · [How do I hide my online status?](#how-do-i-hide-my-online-status) · [Why can't I find my contacts on Telegram?](#why-cant-i-find-my-contacts-on-telegram) · [How do I remove the WhiteBridge banner at the top of a chat?](#how-do-i-remove-the-whitebridge-banner-at-the-top-of-a-chat) · [What is the level badge next to a name, and how do I raise it?](#what-is-the-level-badge-next-to-a-name-and-how-do-i-raise-it) · [How do I change the language of the app?](#how-do-i-change-the-language-of-the-app) · [How do I find Telegram channels and groups?](#how-do-i-find-telegram-channels-and-groups) · [What is the magnifying glass next to the tab bar on iPhone?](#what-is-the-magnifying-glass-next-to-the-tab-bar-on-iphone)
+**Using the app:** [Are my contacts told when I join, and how do I turn that notice off?](#are-my-contacts-told-when-i-join-and-how-do-i-turn-that-notice-off) · [Where is the Nicegram assistant button?](#where-is-the-nicegram-assistant-button) · [How do I see my hidden chats, and how do I unhide a chat?](#how-do-i-see-my-hidden-chats-and-how-do-i-unhide-a-chat) · [What are the hidden chats items called in my language?](#what-are-the-hidden-chats-items-called-in-my-language) · [Why is the Downloads tab missing?](#why-is-the-downloads-tab-missing) · [How do I create a group or a channel?](#how-do-i-create-a-group-or-a-channel) · [Where is my Telegram link, and how do I set a username?](#where-is-my-telegram-link-and-how-do-i-set-a-username) · [How do I get notifications from a muted channel back?](#how-do-i-get-notifications-from-a-muted-channel-back) · [How do I turn off automatic chat translation?](#how-do-i-turn-off-automatic-chat-translation) · [Where is the cache, and how do I clear it?](#where-is-the-cache-and-how-do-i-clear-it) · [How do I save a video to my phone?](#how-do-i-save-a-video-to-my-phone) · [How do I choose the quality when saving a video on iPhone?](#how-do-i-choose-the-quality-when-saving-a-video-on-iphone) · [How do I copy someone's user ID?](#how-do-i-copy-someones-user-id) · [How do I find a public group, channel or person?](#how-do-i-find-a-public-group-channel-or-person) · [How do I see all photos and videos from my chats?](#how-do-i-see-all-photos-and-videos-from-my-chats) · [Where are my archived chats, and how do I unarchive one?](#where-are-my-archived-chats-and-how-do-i-unarchive-one) · [How do I delete my story?](#how-do-i-delete-my-story) · [How do I send a Telegram gift to myself?](#how-do-i-send-a-telegram-gift-to-myself) · [How do I choose where links open?](#how-do-i-choose-where-links-open) · [Where is the history of pages I opened in the app?](#where-is-the-history-of-pages-i-opened-in-the-app) · [How do I add a song to my profile?](#how-do-i-add-a-song-to-my-profile) · [How do I get calls on only one device?](#how-do-i-get-calls-on-only-one-device) · [How do I set an automatic greeting message?](#how-do-i-set-an-automatic-greeting-message) · [Can Nicegram AI write a reply for me?](#can-nicegram-ai-write-a-reply-for-me) · [If I delete my group, is it deleted for everyone?](#if-i-delete-my-group-is-it-deleted-for-everyone) · [How do I delete an old profile photo?](#how-do-i-delete-an-old-profile-photo) · [Why did my messages disappear, and how do I turn off auto-delete?](#why-did-my-messages-disappear-and-how-do-i-turn-off-auto-delete) · [How do I turn off slow mode in my group?](#how-do-i-turn-off-slow-mode-in-my-group) · [Why do messages show the wrong time?](#why-do-messages-show-the-wrong-time) · [How do I delete all messages in a chat?](#how-do-i-delete-all-messages-in-a-chat) · [How do I change my channel's link?](#how-do-i-change-my-channels-link) · [How do I switch to dark mode?](#how-do-i-switch-to-dark-mode) · [How do I hide my online status?](#how-do-i-hide-my-online-status) · [Why can't I find my contacts on Telegram?](#why-cant-i-find-my-contacts-on-telegram) · [How do I remove the WhiteBridge banner at the top of a chat?](#how-do-i-remove-the-whitebridge-banner-at-the-top-of-a-chat) · [What is the level badge next to a name, and how do I raise it?](#what-is-the-level-badge-next-to-a-name-and-how-do-i-raise-it) · [How do I change the language of the app?](#how-do-i-change-the-language-of-the-app) · [How do I find Telegram channels and groups?](#how-do-i-find-telegram-channels-and-groups) · [What is the magnifying glass next to the tab bar on iPhone?](#what-is-the-magnifying-glass-next-to-the-tab-bar-on-iphone)
 
 **Support and advertising:** [What is the Nicegram support e-mail?](#what-is-the-nicegram-support-e-mail) · [How do I reach a person at Nicegram support?](#how-do-i-reach-a-person-at-nicegram-support) · [How do I advertise my channel or project on Nicegram?](#how-do-i-advertise-my-channel-or-project-on-nicegram) · [How do ads in Nicegram work?](#how-do-ads-in-nicegram-work) · [What is King of the Day?](#what-is-king-of-the-day)
 
@@ -33,7 +33,7 @@ each topic step by step.
 
 ## How is Nicegram different from the official Telegram app?
 
-Nicegram is an unofficial Telegram client for iPhone and iPad, Android and macOS, built on Telegram's open-source apps and connected to Telegram's official servers, so it uses your existing Telegram account, chats and contacts. Unlike the official Telegram app, it adds its own features, such as AI tools and managing several accounts in one place.
+Nicegram is an unofficial Telegram client for iPhone and iPad, Android and macOS, built on Telegram's open-source apps and connected to Telegram's official servers, so it uses your existing Telegram account, chats and contacts. Unlike the official Telegram app, it adds its own features, such as AI tools and managing several accounts in one place. Nicegram has no web version among these apps. How to install it on iOS, Android and macOS: <https://nicegram.me/download>.
 
 ## Is Nicegram safe to use?
 
@@ -69,11 +69,19 @@ The notice that someone you know has joined is Telegram's own: Telegram can tell
 
 ## Where is the Nicegram assistant button?
 
-Where the Nicegram assistant is: on iPhone and iPad, tap the button with the Nicegram logo at the top right of the chat list; press and hold the same button to show or hide your hidden chats. On Android, tap the Nicegram tab in the bar at the bottom of the screen.
+Where the Nicegram assistant is: on iPhone and iPad, tap the Nicegram tab in the bar at the bottom of the screen, or the button with the Nicegram logo at the top right of the chat list; press and hold that button and tap Show Secret Chats to see your hidden chats, or Hide Secret Chats to hide them again. On Android, tap the Nicegram tab in the bar at the bottom of the screen.
+
+## How do I see my hidden chats, and how do I unhide a chat?
+
+To see your hidden chats in Nicegram on iPhone and iPad, open the main chat list (the Chats tab), press and hold the button with the Nicegram logo at the top right, then tap Show Secret Chats (in Russian «Показать секретные чаты»): this item means your hidden chats, and they come back where they were (the chat list, a folder or the archive). If the item says Hide Secret Chats («Скрыть секретные чаты»), your hidden chats are already shown. The button is only in the main chat list of Nicegram, not in the archive and not in the Telegram app. On Android, open Settings, then Nicegram, scroll down and turn on Show hidden chats («Показать скрытые чаты»). To stop hiding a chat, show the hidden chats first. Then on iPhone and iPad press and hold the chat and tap Unhide («Показать»); on Android press and hold the chat, open the three-dot menu at the top and tap Unhide chat («Показать чат»). To hide a chat, on iPhone and iPad press and hold it (any chat except Saved Messages) and tap Hide («Скрыть»); on Android press and hold it, open the three-dot menu and tap Hide chat («Скрыть чат»). When you hide one more chat, the chats you hid before are hidden again too. Hidden chats are not Telegram Secret Chats. Hiding a chat does not delete it, but it stops its message notifications. On iPhone and iPad hiding also mutes the chat, and it stays muted after you unhide it: to get notifications again, press and hold the chat and tap Unmute. On Android a hidden chat sends no message notifications while Show hidden chats is off, but calls from it still ring.
+
+## What are the hidden chats items called in my language?
+
+What the hidden chats items are called when Nicegram is in another language. The order is the same everywhere: on iPhone and iPad Show Secret Chats (show the hidden chats) / Hide Secret Chats (hide them again) / Unhide / Hide; on Android Show hidden chats / Unhide chat / Hide chat. Simplified Chinese: iPhone 显示秘密聊天 / 隐藏秘密聊天 / 取消隐藏 / 隐藏; Android 显示隐藏的聊天 / 显示聊天 / 隐藏聊天. Traditional Chinese: iPhone 顯示秘密聊天 / 隱藏秘密聊天 / 取消隱藏 / 隱藏; Android as in Simplified Chinese. Arabic: iPhone إظهار الدردشات السرية / إخفاء الدردشات السرية / إظهار / إخفاء; Android إظهار الدردشات المخفية / إظهار الدردشة / إخفاء الدردشة. Turkish: iPhone Gizli Sohbetleri Göster / Gizli Sohbetleri Gizle / Göster / Gizle; Android Gizli Sohbetleri Göster / Sohbeti Göster / Sohbeti Gizle. Spanish: iPhone Mostrar Chats Secretos / Ocultar Chats Secretos / Mostrar / Esconder; Android Mostrar chats ocultos / Mostrar chat / Ocultar chat. Portuguese: iPhone Mostrar Chats Secretos / Ocultar Chats Secretos / Revelar / Esconder; Android Exibir chats ocultos / Mostrar chat / Ocultar chat. German, French, Italian, Korean, Polish and Vietnamese have names of their own; in other languages, for example Persian and Ukrainian, these items stay in English. The Russian names stand beside each step in the answer about how to see, hide and unhide chats.
 
 ## Why is the Downloads tab missing?
 
-On iPhone and iPad, Downloads is a tab of the search above the chat list, and Nicegram shows it only while your list of recent downloads has files in it. If that list is empty, for example after Clear Download List, the Downloads tab disappears; it comes back as soon as you download a file again. On Android, the Downloads tab is always in search, and the download icon at the top of the chat list appears only while files are downloading or you have downloads you have not opened yet.
+The history of videos and files you downloaded is the Downloads tab of search, under Recently Downloaded. It holds what you started to download yourself, not what was downloaded automatically, and only the latest: up to 200 on iPhone and iPad, about 100 on Android. On iPhone and iPad photos are not in it, and a file leaves the list when it is cleared from the cache or its message is deleted. There, Downloads is a tab of the search above the chat list, and Nicegram shows it only while that list has files in it. If it is empty, for example after Clear Download List, the tab disappears; it comes back as soon as you download a file again. On Android, the Downloads tab is always in search, and the download icon at the top of the chat list appears only while files are downloading or you have downloads you have not opened yet.
 
 ## How do I create a group or a channel?
 
@@ -97,7 +105,7 @@ The cache is kept on your device. Open Settings, then Data and Storage, then Sto
 
 ## How do I save a video to my phone?
 
-To save a video, press and hold it in the chat and tap Save Video on iPhone and iPad (it appears once the video has downloaded) or Save to gallery on Android. Android puts it in the Telegram folder inside Movies; iPhone adds it to the Photos library. If the chat or message restricts saving, the option is not shown.
+To save a photo or video, press and hold it in the chat and tap Save Image or Save Video on iPhone and iPad (it appears once the file has downloaded) or Save to gallery on Android. Android puts a video in the Telegram folder inside Movies; iPhone adds photos and videos to the Photos library if Nicegram has access to Photos (iPhone Settings, then Privacy, then Photos). The option is not shown if the chat or the message does not allow copying and forwarding, or if it is a one-time or paid photo or video. The ban on copying is Telegram's protection: the admins of a group or channel turn it on, and in a private chat either side can. Nicegram Premium does not lift it. If none of this applies and saving still fails, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>). Give your phone model and app version.
 
 ## How do I choose the quality when saving a video on iPhone?
 
@@ -117,7 +125,7 @@ Tap the search field at the top of the chat list and switch to the Media tab to 
 
 ## Where are my archived chats, and how do I unarchive one?
 
-Archived chats are in Archived Chats at the top of your chat list; if you don't see it, swipe down on the chat list. To move a chat back, open Archived Chats, swipe left on the chat and tap Unarchive (on Android, swiping left unarchives it by default).
+Archived chats are in Archived Chats at the top of your chat list; if you don't see it, swipe down on the chat list. To move a chat back, open Archived Chats, swipe left on the chat and tap Unarchive (on Android, swiping left unarchives it by default). To archive a chat on iPhone or iPad, swipe left on it in the chat list and tap Archive, or tap Edit at the top, select chats and tap Archive at the bottom. If neither shows Archive, you are probably in a folder: open All Chats (or All) first. On iPhone and iPad, the menu that opens when you hold a chat has no Archive option in Nicegram: nothing is missing on your phone. On Android, hold the chat, then tap Archive at the top or in the three-dot menu.
 
 ## How do I delete my story?
 
@@ -125,7 +133,7 @@ Open your story, tap its menu button, choose Delete Story on iPhone or Delete on
 
 ## How do I send a Telegram gift to myself?
 
-Open Settings and tap Send a Gift. You are listed at the top to buy yourself a gift; tap yourself and choose the gift. You can show it on your page or keep it for later.
+Nicegram has no Send a Gift row in Settings, on iPhone or Android. If your profile already shows a gift, open your own profile (on iPhone and iPad: Settings, then My Profile; on Android: the Profile tab at the bottom), then Gifts, and tap Send Gifts to Friends. You are in the list too, marked "buy yourself a gift": tap yourself and choose the gift. You can show it on your page or keep it for later. Without a gift in your profile, the Gifts tab is not there. On iPhone and iPad you can also type Send a Gift in the search field of Settings, even without a gift in your profile.
 
 ## How do I choose where links open?
 
@@ -145,7 +153,7 @@ In the app where you want calls, open Settings, then Devices, and tap the other 
 
 ## How do I set an automatic greeting message?
 
-Open Settings, then Telegram Business, then Greeting Messages, and create a greeting; it is sent automatically to new people who write to you. Away Messages on the same screen reply while you are away.
+Auto replies are in Settings, then Telegram Business. Greeting Messages are sent automatically to people who write to you for the first time or after a long pause; Away Messages on the same screen reply while you are away. To set one up, open it, switch it on and create a message (on Android, tap Save at the top). To turn off auto reply, open the same page, switch off Send Greeting Message or Send Away Message and go back: the change is saved when you leave the page. If replies still go out, open Chatbots there: a bot added to your account can answer for you too. All of this needs Telegram Premium, Telegram's own subscription, not Nicegram Premium.
 
 ## Can Nicegram AI write a reply for me?
 
@@ -177,11 +185,11 @@ To delete all messages in a chat at once: on iPhone, open the chat, tap its name
 
 ## How do I change my channel's link?
 
-To change your channel's link, open the channel, tap its name, then Edit, then Channel Type. A public channel's link is t.me/ followed by a name you choose: at least 5 characters, using a-z, 0-9 and underscores. A private channel uses an invite link instead. You need the right to change the channel's info.
+To change your channel's link, open the channel, tap its name, then Edit, then Channel Type. A public channel's link is t.me/ followed by a name you choose: at least 5 characters, using a-z, 0-9 and underscores. A private channel uses an invite link instead. On iPhone you need the right to change the channel's info; on Android only the channel's owner sees Channel Type.
 
 ## How do I switch to dark mode?
 
-To switch to dark mode on iPhone, go to Settings, then Appearance, and pick the Night theme; or open Auto-Night Theme and choose System to follow your phone's dark mode. On Android, go to Settings, then Chat Settings, then Auto-Night Mode, and choose System Default, Scheduled or Adaptive, or pick a night theme in Chat Settings.
+To switch to dark mode on iPhone, go to Settings, then Appearance, and turn on Night Mode; or open Auto-Night Theme and choose System to follow your phone's dark mode. On Android, go to Settings, then Chat Settings, then Auto-Night Mode, and choose System Default, Scheduled or Adaptive, or pick a night theme in Chat Settings.
 
 ## How do I hide my online status?
 
@@ -201,11 +209,11 @@ The level badge next to a name in a profile is Telegram's rating. Telegram calcu
 
 ## How do I change the language of the app?
 
-To change the language of the Nicegram interface, open Settings, then Language, and choose a language from the list. It is the same setting as in Telegram, and the list shows the languages Telegram offers. Nicegram's own menus follow the language you choose; where a Nicegram menu has no translation into that language, it is shown in English.
+To change the language of the Nicegram interface, open Settings, then Language, and choose a language from the list. It is the same setting as in Telegram: the list shows the languages Telegram offers and also unofficial translations that Nicegram adds, such as 简体中文 (聪聪) and 正體中文 for Chinese. On iPhone and iPad, after you tap one of the added translations, tap Change in the panel that opens. Nicegram's own menus follow the language you choose; where a Nicegram menu has no translation into that language, it is shown in English.
 
 ## How do I find Telegram channels and groups?
 
-To find Telegram channels, chats, groups, bots, stickers and Mini Apps, browse Nicegram Hub on the website: <https://nicegram.me/hub>. It lists the top ones by category and language, and opens any of them in Nicegram in one tap.
+To find Telegram channels, chats, groups, bots, stickers and Mini Apps on a topic that interests you, browse Nicegram Hub, a catalog on the website: <https://nicegram.me/hub>. It lists the top ones by category and language, and opens any of them in Nicegram in one tap.
 
 ## What is the magnifying glass next to the tab bar on iPhone?
 
@@ -237,7 +245,7 @@ To sign your account out on every other device, open Settings, then Devices, and
 
 ## How do I change my phone number?
 
-On iPhone, open Settings, tap Edit and then Change Number; on Android, open Settings and tap your phone number, then Change Number. Enter the new number: Telegram sends the confirmation code by SMS to that new number. If the new number already has its own Telegram account, the app tells you and the change cannot go ahead.
+On iPhone, open Settings, tap Edit and then Change Number; on Android, open Settings, then Account, tap your phone number, then Change Number. Enter the new number: Telegram sends the confirmation code by SMS to that new number. If the new number already has its own Telegram account, the app tells you and the change cannot go ahead. Telegram can also refuse on a device you have just connected, sometimes with only a general error. Telegram's documentation says to wait at least 24 hours: use a device connected earlier or wait a day.
 
 ## Can I turn off the login email?
 
@@ -305,7 +313,7 @@ Nicegram's Privacy Policy (<https://nicegram.me/privacy-policy>) says Nicegram c
 
 ## Why does Nicegram ask for my contacts, location or call log?
 
-Nicegram asks your permission before syncing your contacts; you can stop syncing or delete synced contacts in Settings > Privacy & Security > Data Settings. When you share your location in a chat or turn on "Make me visible to people nearby", Nicegram uses it to show your location to the people you share it with. On Android, Nicegram may ask for access to your call log so it can verify your account with a phone call instead of a code; it uses this only to confirm that verification call.
+Nicegram asks your permission before syncing your contacts; you can stop syncing or delete synced contacts in Settings > Privacy & Security > Data Settings. When you share your location in a chat, Nicegram uses it to show your location to the people you share it with. On Android, Nicegram may ask for access to your call log so it can verify your account with a phone call instead of a code; it uses this only to confirm that verification call.
 
 ## Why does Nicegram ask for camera and microphone access?
 
@@ -329,7 +337,7 @@ Nicegram is free to download. A Nicegram Premium subscription unlocks additional
 
 ## How do I get or turn on Nicegram Premium?
 
-To get or activate Nicegram Premium, open Settings in Nicegram and tap Premium; on Android it is right under AI Assistant. A row called Telegram Premium is Telegram's own subscription, not this one. The Nicegram Premium screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed, reinstalled Nicegram or moved to a new device? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it.
+To get or activate Nicegram Premium, open Settings in Nicegram and tap Premium; on Android it is right under AI Assistant. A row called Telegram Premium is Telegram's own subscription, not this one. The Nicegram Premium screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed, reinstalled Nicegram or moved to a new device? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it. If a list of Premium settings opens instead of the plans (for example Ignored Languages), the app already counts your subscription as active, and that list has no Restore purchase.
 
 ## How do I cancel a subscription or ask for a refund?
 
@@ -341,11 +349,11 @@ You cancel a Nicegram Premium subscription yourself, in the store where you boug
 
 ## Where is the Telegram account that comes with Nicegram Premium+?
 
-Nicegram Premium+ includes a Telegram account. If the Premium+ account was not received, first open the accounts section in Nicegram, where the account's session should be. If it is not there, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>), who issues the account by hand. If you want a refund: if you paid in the App Store, ask Apple at <https://reportaproblem.apple.com> (choose "I'd like to", then "Request a refund"), and if Apple declines, write to the support manager, who looks into it; if you paid in Google Play or another way, the support manager arranges the refund.
+Nicegram Premium+ includes a Telegram account. If you bought Premium+ but the Telegram account did not arrive (was not received), first open the accounts section in Nicegram, where the account's session should be. If it is not there, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>), who issues the account by hand. If you want a refund: if you paid in the App Store, ask Apple at <https://reportaproblem.apple.com> (choose "I'd like to", then "Request a refund"), and if Apple declines, write to the support manager, who looks into it; if you paid in Google Play or another way, the support manager arranges the refund.
 
 ## Why does my free trial show no active subscription?
 
-If you started a free trial of Nicegram Premium but your profile shows no active subscription: the trial runs in the App Store or Google Play, and your Nicegram profile shows Premium only after Nicegram confirms the purchase. Open the Premium screen and tap "Restore purchase" while signed in with the same Apple ID or Google account that started the trial. A subscription counts for the Nicegram account that confirmed it last.
+If you started a free trial of Nicegram Premium but your profile shows no active subscription: the trial runs in the App Store or Google Play, and your Nicegram profile shows Premium only after Nicegram confirms the purchase. Open the Premium screen and tap "Restore purchase" while signed in with the same Apple ID or Google account that started the trial. A subscription counts for the Nicegram account that confirmed it last. If a list of Premium settings opens instead of the plans (for example Ignored Languages), the app already counts your subscription as active, and that list has no Restore purchase. In that case, write to a person at Nicegram support in Telegram: @nicegram_support_manager (<https://t.me/nicegram_support_manager>).
 
 ## How many AI messages does each plan include?
 
@@ -353,7 +361,7 @@ Nicegram AI has no fixed number of messages per plan. Each AI request is paid fr
 
 ## How do I hide 18+ content?
 
-To hide 18+ content, turn off Show 18+ Content: on iPhone and iPad it is in Settings, then Data and Storage; on Android in Settings, then Chat Settings. The switch appears only when Telegram lets your account change this setting.
+To hide 18+ content, turn off Show 18+ Content: on iPhone and iPad it is in Settings, then Data and Storage; on Android in Settings, then Chat Settings. This is Telegram's own switch and it needs no subscription. It appears only when Telegram lets your account change this setting.
 
 ## Why can't I see sensitive (18+) or restricted content?
 
