@@ -1,7 +1,7 @@
 ---
 description: Short answers about Nicegram safety, VPN, downloads, official channels, interface language, finding channels and groups, search, support, advertising, login code, banned number, hacked or deleted account, privacy, permissions, scams, spam, Premium, refunds, sensitive content, wallet, ATT points, deleted messages, Ghost mode.
-generated_from: nicegram/dataroom@6293427
-rendered_on: 2026-12-29
+generated_from: nicegram/dataroom@e5e6b01
+rendered_on: 2026-12-30
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
@@ -53,7 +53,7 @@ Download Nicegram for iPhone and iPad from the App Store (<https://apps.apple.co
 
 ## Which iOS or Android version does Nicegram need?
 
-The current Nicegram for iPhone and iPad needs iOS 15 or later, and Nicegram for Android needs Android 7.0 or later.
+Which version of iOS or Android does it need? The current Nicegram for iPhone and iPad needs iOS 15 or later, and Nicegram for Android needs Android 7.0 or later.
 
 ## How do I install Nicegram on Huawei or a phone without Google Play?
 
@@ -73,7 +73,7 @@ Where the Nicegram assistant is: on iPhone and iPad, tap the Nicegram tab in the
 
 ## How do I see my hidden chats, and how do I unhide a chat?
 
-To see your hidden chats in Nicegram on iPhone and iPad, open the main chat list (the Chats tab), press and hold the button with the Nicegram logo at the top right, then tap Show Secret Chats (in Russian «Показать секретные чаты»): this item means your hidden chats, and they come back where they were (the chat list, a folder or the archive). If the item says Hide Secret Chats («Скрыть секретные чаты»), your hidden chats are already shown. The button is only in the main chat list of Nicegram, not in the archive and not in the Telegram app. On Android, open Settings, then Nicegram, scroll down and turn on Show hidden chats («Показать скрытые чаты»). To stop hiding a chat, show the hidden chats first. Then on iPhone and iPad press and hold the chat and tap Unhide («Показать»); on Android press and hold the chat, open the three-dot menu at the top and tap Unhide chat («Показать чат»). To hide a chat, on iPhone and iPad press and hold it (any chat except Saved Messages) and tap Hide («Скрыть»); on Android press and hold it, open the three-dot menu and tap Hide chat («Скрыть чат»). When you hide one more chat, the chats you hid before are hidden again too. Hidden chats are not Telegram Secret Chats. Hiding a chat does not delete it, but it stops its message notifications. On iPhone and iPad hiding also mutes the chat, and it stays muted after you unhide it: to get notifications again, press and hold the chat and tap Unmute. On Android a hidden chat sends no message notifications while Show hidden chats is off, but calls from it still ring.
+To see your hidden chats in Nicegram on iPhone and iPad, open the main chat list (the Chats tab), press and hold the button with the Nicegram logo at the top right, then tap Show Secret Chats (in Russian «Показать секретные чаты»): this item means your hidden chats, and they come back where they were (the chat list, a folder or the archive). If the item says Hide Secret Chats («Скрыть секретные чаты»), your hidden chats are already shown. The button is only in the main chat list of Nicegram, not in the archive and not in the Telegram app. On Android, open Settings, then Nicegram, scroll down and turn on Show hidden chats («Показать скрытые чаты»). To stop hiding a chat, show the hidden chats first. Then on iPhone and iPad press and hold the chat and tap Unhide («Показать»); on Android press and hold the chat, open the three-dot menu at the top and tap Unhide chat («Показать чат»). To hide a chat, on iPhone and iPad press and hold it (any chat except Saved Messages) and tap Hide («Скрыть»); on Android press and hold it, open the three-dot menu and tap Hide chat («Скрыть чат»). When you hide one more chat, the chats you hid before are hidden again too. Hidden chats are not the same as Telegram Secret Chats, but a Secret Chat can be hidden with the same steps. Hiding a chat does not delete it, but it stops its message notifications. On iPhone and iPad hiding also mutes the chat, and it stays muted after you unhide it: to get notifications again, press and hold the chat and tap Unmute. On Android a hidden chat sends no message notifications while Show hidden chats is off, but calls from it still ring.
 
 ## What are the hidden chats items called in my language?
 
@@ -85,11 +85,11 @@ The history of videos and files you downloaded is the Downloads tab of search, u
 
 ## How do I create a group or a channel?
 
-To create a group or channel, go to Chats, tap the pencil icon for a new message, and choose New Group or New Channel. In a group, members talk together; a channel broadcasts your posts to subscribers. Both run on Telegram, so they work the same way in any Telegram app.
+To make or create a group or channel, go to Chats, tap the pencil icon for a new message, and choose New Group or New Channel. In a group, members talk together, for example you and your friends; a channel broadcasts your posts and news to subscribers. Both run on Telegram, so they work the same way in any Telegram app.
 
 ## Where is my Telegram link, and how do I set a username?
 
-Your Telegram link is t.me/ followed by your username, and it starts a chat with you. Without a username there is no link. To set one, go to Settings (on iPhone, tap Edit first), tap Username and choose one of at least 5 characters; the screen then shows your link. Anyone can look you up by your username.
+Your Telegram link is t.me/ followed by your username, and it starts a chat with you. Without a username there is no link. To set one, go to Settings (on iPhone, tap Edit first), tap Username and choose one of at least 5 characters; the screen then shows your link. Anyone can look you up by your username. To let people find your account by a QR code, open Settings on iPhone or iPad, or the Profile tab on Android, and tap the QR code button at the top left: it shows a code to share.
 
 ## How do I get notifications from a muted channel back?
 
@@ -121,7 +121,7 @@ Tap the search field at the top of the chat list and type the name of the group 
 
 ## How do I see all photos and videos from my chats?
 
-Tap the search field at the top of the chat list and switch to the Media tab to see photos and videos from your chats. For one chat, open it, tap its name at the top and open the Media tab.
+To find an old photo, picture or video someone sent you, tap the search field at the top of the chat list and switch to the Media tab to see photos and videos from your chats. To see the pictures and videos from one chat without scrolling through the messages, open it, tap its name at the top and open the Media tab.
 
 ## Where are my archived chats, and how do I unarchive one?
 
@@ -129,7 +129,7 @@ Archived chats are in Archived Chats at the top of your chat list; if you don't 
 
 ## How do I delete my story?
 
-Open your story, tap its menu button, choose Delete Story on iPhone or Delete on Android, and confirm.
+To delete or remove a story you posted, open your story, tap its menu button, choose Delete Story on iPhone or Delete on Android, and confirm.
 
 ## How do I send a Telegram gift to myself?
 
@@ -137,11 +137,11 @@ Nicegram has no Send a Gift row in Settings, on iPhone or Android. If your profi
 
 ## How do I choose where links open?
 
-On iPhone, go to Settings, then Privacy and Security, then Open Links in, and pick Telegram to open links inside the app, or Safari or another installed browser. On Android, go to Settings, then Chat Settings, and turn In-App Browser on to open links in the app, or off to use your phone's browser.
+To open links you click in your normal browser instead of inside the app, to change the default browser for them, or the other way round: on iPhone, go to Settings, then Privacy and Security, then Open Links in, and pick Telegram to open links inside the app, or Safari or another installed browser, for example Chrome, Firefox or DuckDuckGo. On Android, go to Settings, then Chat Settings, and turn In-App Browser on to open links in the app, or off to use your phone's browser.
 
 ## Where is the history of pages I opened in the app?
 
-On iPhone, open any web link in the in-app browser and tap the address bar: pages you opened are under Recently Visited. On Android, go to Settings, then Chat Settings, tap the In-App Browser row and tap View History.
+To find a page or website again that you opened inside the app, look in the browser's history. On iPhone, open any web link in the in-app browser and tap the address bar: pages you opened are under Recently Visited. On Android, go to Settings, then Chat Settings, tap the In-App Browser row and tap View History.
 
 ## How do I add a song to my profile?
 
@@ -149,7 +149,7 @@ Play the song (an audio file) in any chat, open the player and tap Add to Profil
 
 ## How do I get calls on only one device?
 
-In the app where you want calls, open Settings, then Devices, and tap the other device in the list. On iPhone turn off Incoming Calls under Accept on This Device; on Android turn off Accept Calls. That device stays signed in but does not take calls.
+To stop calls from ringing on another device where you are signed in: in the app where you want calls, open Settings, then Devices, and tap the other device in the list. On iPhone turn off Incoming Calls under Accept on This Device; on Android turn off Accept Calls. That device stays signed in but does not take calls.
 
 ## How do I set an automatic greeting message?
 
@@ -157,7 +157,7 @@ Auto replies are in Settings, then Telegram Business. Greeting Messages are sent
 
 ## Can Nicegram AI write a reply for me?
 
-On iPhone and iPad, press and hold a text message someone sent you and tap Draft a Reply. Nicegram AI writes a reply into your message field; you edit it and send it yourself.
+On iPhone and iPad, Nicegram AI can write an answer to a message for you: press and hold a text message someone sent you and tap Draft a Reply. Nicegram AI writes a reply into your message field (it suggests a response); you edit it and send it yourself.
 
 ## If I delete my group, is it deleted for everyone?
 
@@ -165,11 +165,11 @@ Only if you choose so. When the owner deletes a group, Nicegram asks whether to 
 
 ## How do I delete an old profile photo?
 
-To delete an old profile photo, open Settings and tap your photo to open it full screen, then swipe to the photo you want to remove. On iPhone and iPad tap Edit, then Delete Photo, and confirm with Remove. On Android tap the three-dot menu, then Delete, and confirm.
+To delete an old or previous profile photo (picture, avatar), open Settings and tap your photo to open it full screen, then swipe to the photo you want to remove. On iPhone and iPad tap Edit, then Delete Photo, and confirm with Remove. On Android tap the three-dot menu, then Delete, and confirm.
 
 ## Why did my messages disappear, and how do I turn off auto-delete?
 
-Messages can disappear because of auto-delete: a chat or group can delete messages automatically after a set time. To check or turn it off, open the chat and tap its name. On iPhone tap More, then Adjust Auto-Delete, then Disable; on Android tap the three-dot menu, then Auto-Delete, then Disable.
+Messages can disappear because of auto-delete: a chat or group can delete messages automatically after a set time. To check it, stop it or turn it off, open the chat and tap its name. On iPhone tap More, then Adjust Auto-Delete, then Disable; on Android tap the three-dot menu, then Auto-Delete, then Disable.
 
 ## How do I turn off slow mode in my group?
 
@@ -193,7 +193,7 @@ To switch to dark mode on iPhone, go to Settings, then Appearance, and turn on N
 
 ## How do I hide my online status?
 
-To hide when you are online, go to Settings, then Privacy and Security, then Last Seen (Last Seen & Online on Android), and choose My Contacts or Nobody; you can also add exceptions for specific people. People you hide it from see an approximate time instead, such as recently or within a week, and you see the same for them.
+To hide when you are online (you cannot set yourself offline, only hide it), go to Settings, then Privacy and Security, then Last Seen (Last Seen & Online on Android), and choose My Contacts or Nobody; you can also add exceptions for specific people. People you hide it from see an approximate time instead, such as recently or within a week, and you see the same for them unless you have Telegram Premium.
 
 ## Why can't I find my contacts on Telegram?
 
@@ -241,7 +241,7 @@ King of the Day is a daily auction for advertisers: the winning bid gets the fir
 
 ## How do I end my sessions on other devices?
 
-To sign your account out on every other device, open Settings, then Devices, and tap Terminate all other sessions; to end just one, tap it in the list. Only the device in your hand stays signed in. If the account was bought through Telegram Sessions, contact support before ending sessions.
+To log out of all your other devices at once and sign your account out there, for example on an old laptop, open Settings, then Devices, and tap Terminate all other sessions; to end just one, tap it in the list. Only the device in your hand stays signed in. If the account was bought through Telegram Sessions, contact support before ending sessions.
 
 ## How do I change my phone number?
 
@@ -281,7 +281,7 @@ If your account may be compromised (someone got into it or changed your password
 
 ## How do I delete my account?
 
-To remove an account only from Nicegram on this device, log out of it instead (Log Out in the account's settings): the Telegram account and its chats stay, and logging out ends its Secret Chats. To delete your account, use Telegram's deactivation page: <https://my.telegram.org/auth?to=delete>. Deleting the account permanently removes your messages, contacts and other data, must be confirmed through your Telegram account and cannot be undone. Groups and channels you created stay without a creator (admins keep their rights), and your contacts keep their copies of the messages you sent them. If you sign up again, you start as a new user and do not get your history, contacts or groups back.
+To remove an account only from Nicegram on this device, log out of it instead (Log Out in the account's settings): the Telegram account and its chats stay, and logging out ends its Secret Chats. To delete your account permanently (for good), use Telegram's deactivation page: <https://my.telegram.org/auth?to=delete>. Deleting the account permanently removes your messages, contacts and other data, must be confirmed through your Telegram account and cannot be undone. Groups and channels you created stay without a creator (admins keep their rights), and your contacts keep their copies of the messages you sent them. If you sign up again, you start as a new user and do not get your history, contacts or groups back.
 
 ## What does "Too many attempts" at sign-in mean?
 
@@ -293,7 +293,7 @@ Open Settings, then Privacy and Security, then Messages, choose Charge for Messa
 
 ## How do I stop strangers from contacting me?
 
-Open Settings, then Privacy and Security. There you choose who can see your phone number and find you by it, who can call you, who can add you to groups and who can message you. Anyone you never want to hear from can be added to Blocked Users on the same screen.
+To hide your phone number from other people and to limit what strangers can do, open Settings, then Privacy and Security. There you choose who can see your phone number and find you by it, who can call you, who can add you to groups and who can message you. Anyone you never want to hear from can be added to Blocked Users on the same screen.
 
 ## How do I hide when I read messages?
 
@@ -313,7 +313,7 @@ Nicegram's Privacy Policy (<https://nicegram.me/privacy-policy>) says Nicegram c
 
 ## Why does Nicegram ask for my contacts, location or call log?
 
-Nicegram asks your permission before syncing your contacts; you can stop syncing or delete synced contacts in Settings > Privacy & Security > Data Settings. When you share your location in a chat, Nicegram uses it to show your location to the people you share it with. On Android, Nicegram may ask for access to your call log so it can verify your account with a phone call instead of a code; it uses this only to confirm that verification call.
+Nicegram asks your permission before syncing (uploading) your contacts; you can stop syncing or delete synced contacts in Settings > Privacy & Security > Data Settings. When you share your location in a chat, Nicegram uses it to show your location to the people you share it with. On Android, Nicegram may ask for access to your call log so it can verify your account with a phone call instead of a code; it uses this only to confirm that verification call.
 
 ## Why does Nicegram ask for camera and microphone access?
 
@@ -337,7 +337,7 @@ Nicegram is free to download. A Nicegram Premium subscription unlocks additional
 
 ## How do I get or turn on Nicegram Premium?
 
-To get or activate Nicegram Premium, open Settings in Nicegram and tap Premium; on Android it is right under AI Assistant. A row called Telegram Premium is Telegram's own subscription, not this one. The Nicegram Premium screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed, reinstalled Nicegram or moved to a new device? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it. If a list of Premium settings opens instead of the plans (for example Ignored Languages), the app already counts your subscription as active, and that list has no Restore purchase.
+To buy, get or activate Nicegram Premium (the paid version, the Nicegram subscription), open Settings in Nicegram and tap Premium; on Android it is right under AI Assistant. A row called Telegram Premium is Telegram's own subscription, not this one. The Nicegram Premium screen shows the plans and their prices, and you buy the subscription there through the App Store or Google Play. Premium turns on once Nicegram confirms the purchase. Already subscribed and paid for it, reinstalled Nicegram or moved to a new device or phone? Open the same screen and tap "Restore purchase" while signed in with the Apple ID or Google account that bought it. If a list of Premium settings opens instead of the plans (for example Ignored Languages), the app already counts your subscription as active, and that list has no Restore purchase.
 
 ## How do I cancel a subscription or ask for a refund?
 
@@ -385,4 +385,4 @@ Nicegram replaced Ghost mode with Preview mode in version 5.15.4 (29 February 20
 
 ## Does Nicegram have eSIM?
 
-Nicegram has no built-in eSIM or mobile data feature. An early eSIM integration from 2022 was removed from the app in 2024.
+Nicegram has no built-in eSIM or mobile data (mobile internet) feature. An early eSIM integration from 2022 was removed from the app in 2024.
