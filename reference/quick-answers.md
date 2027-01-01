@@ -1,7 +1,7 @@
 ---
 description: Short answers about Nicegram safety, VPN, downloads, official channels, interface language, finding channels and groups, search, support, advertising, login code, banned number, hacked or deleted account, privacy, permissions, scams, spam, Premium, refunds, sensitive content, wallet, ATT points, deleted messages, Ghost mode.
-generated_from: nicegram/dataroom@e5e6b01
-rendered_on: 2026-12-30
+generated_from: nicegram/dataroom@b0eb2bc
+rendered_on: 2027-01-01
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
@@ -101,7 +101,7 @@ When a chat shows a bar with Show Original at the top, tap it to see the message
 
 ## Where is the cache, and how do I clear it?
 
-The cache is kept on your device. Open Settings, then Data and Storage, then Storage Usage to see how much space photos, videos, files and other data take; on iPhone and iPad the Chats tab shows which chats use it. You can clear all of it or only what you select. The media stays in the Telegram cloud and can be downloaded again.
+The cache is kept on your device. Open Settings, then Data and Storage, then Storage Usage to see how much space photos, videos, files and other data take; on iPhone and iPad the Chats tab shows which chats use it. You can clear all of it or only what you select. Media from ordinary chats stays in the Telegram cloud and can be downloaded again; media from Secret Chats does not, so save what you need first.
 
 ## How do I save a video to my phone?
 

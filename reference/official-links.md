@@ -1,7 +1,7 @@
 ---
 description: Official Nicegram downloads, websites, Telegram channels and chats, support contacts, social networks and e-mail addresses.
-generated_from: nicegram/dataroom@e5e6b01
-rendered_on: 2026-12-30
+generated_from: nicegram/dataroom@b0eb2bc
+rendered_on: 2027-01-01
 ---
 
 <!-- Generated page: do not edit it here. Change the source in the Nicegram data room and run the generator again. -->
